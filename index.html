@@ -1,0 +1,96 @@
+<div class="container" dir="rtl" style="text-align:center;">
+  
+  <body>
+  <div class="containert">
+ 
+
+        <h2>أسماء الله الحسنى</h2>
+        <div class="names-grid">
+            <!-- سيتم إضافة الأسماء هنا باستخدام JavaScript -->
+        </div>
+    </div>
+   <style>
+h2 {
+    color: yellow;
+    font-size: 32px;
+    margin-bottom: 20px;
+    padding:15px auto;
+    box-shadow:1px 1px 8px #fff;}
+h2:hover {
+  background-color: orange;
+  color: black;
+  
+}
+.containert {
+    max-width: auto;
+font-family: 'Arial', sans-serif;
+    direction: rtl;
+    text-align: center;
+    padding: 8px 15px;
+width:auto;
+background:#000000;
+display:block;
+height: auto;
+overflow: scroll;
+border-radius:8px;
+}
+
+.names-grid {
+    display: grid ;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 3fr));
+    gap: 20px;
+    padding: 10px;
+    margin:10px 20px;
+   max-height:  inherit;
+overflow: scroll;
+}
+
+.name-box {
+    background-color: green;
+    color: #E4E6F9;
+    font-size: 18px;
+    border:1px solid #46AD79 ;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 15px 15px;
+    box-shadow:1px 1px 8px #DFFFEF;    
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.name-box:hover {
+    background-color: orange;
+    color:black;
+    font-size:23px;
+}
+</style >
+    <script>
+// أسماء الله الحسنى (99 اسم)
+const names = [
+    "الله", "الرحمان", "الرحيم", "الملك", "القدوس", "السلام", "المؤمن", "المهيمن", "العزيز", "الجبار",
+    "المتكبر", "الخالق", "البارئ", "المصور", "الغفار", "القهار", "الوهاب", "الرزاق", "الفتاح", "العليم",
+    "القابض", "الباسط", "الخافض", "الرافع", "المعز", "المذل", "السميع", "البصير", "الحكم", "العدل",
+    "اللطيف", "الخبير", "الحليم", "العظيم", "الغفور", "الشكور", "العالي", "الكبير", "المجيب", "الواسع",
+    "الحكيم", "الودود", "المجيد", "الباعث", "الشهيد", "الحق", "الوكيل", "القوي", "المتين", "الولي",
+    "الحميد", "المحصي", "المبدئ", "المعيد", "المحيي", "المميت", "الحي", "القيوم", "الواجد", "الماجد",
+    "الواحد", "الأحد", "الصمد", "القادر", "المقتدر", "المقدم", "المؤخر", "الأول", "الآخر", "الظاهر",
+    "الباطن", "الولي", "الحميد", "المحصي", "المبدئ", "المعيد", "المحيي", "المميت", "الحي", "القيوم",
+    "الجامع", "الغني", "المانع", "الضار", "النافع", "النور", "الهادي", "البديع", "الباقي", "الوارث",
+    "الرشيد", "الصبور", "البر", "التواب", "المنتقم", "العفو", "الرؤوف", "مالك الملك", "ذو الجلال والإكرام", "المقسط",
+    "الجامع", "الغني", "المغني", "المانع", "الضار", "النافع", "النور", "الهادي", "البديع", "الباقي"
+];
+
+// إضافة الأسماء إلى الصفحة
+const namesGrid = document.querySelector('.names-grid');
+names.forEach(name => {
+    const div = document.createElement('div');
+    div.classList.add('name-box');
+    div.textContent = name;
+    namesGrid.appendChild(div);
+});
+
+</script>
+
+</div>
+  
+</div>
